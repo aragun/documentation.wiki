@@ -1,4 +1,5 @@
 Here are a few pages to get started:
+* [MSDN Documentation](https://docs.microsoft.com/en-gb/information-protection/develop/active-directory-rights-management-services-multi-platform-thin-client-sdk-portal)
 * [How to Build](https://github.com/aragun/documentation/wiki/How-to-Build)
 * [How to Use](https://github.com/aragun/documentation/wiki/How-to-Use)
 * [Examples](https://github.com/aragun/documentation/wiki/Examples)
