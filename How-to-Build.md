@@ -29,30 +29,16 @@ For detailed guidance of the code samples, see [Linux code examples](https://msd
   execute command: git clone https://github.com/AzureAD/rms-sdk-for-cpp.git
   ```
 
-5. Switch to the 'feature/winport-evo' branch.
-   ```
-   cd rms-sdk-for-cpp
-   git checkout feature/winport-evo
-   ```
-   
-6. You will need to create a third_party folder that has SDK dependencies. Create this folder as the child of the sdk root folder (rms-sdk-for-cpp in this case). If you are a developer outside Microsoft, use the third_party folder provided by us (rename whichever you are using between third_party_msvc15win32 and third_party_msvc15win64 to third_party). Microsoft Redmond users can do so as follows.
-   ```
-   cd rms-sdk-for-cpp
-   mkdir third_party
-   For 32-bit build, do:
-   cp //rmsfs/users/anuprat/third_party_msvc15win32/* third_party -r
-   For 64-bit build, do:
-   cp //rmsfs/users/anuprat/third_party_msvc15win64/* third_party -r
-   ```
+5. Create a third_party folder for SDK dependencies (which includes OpenSSL at this point) as the child of the sdk root folder (rms-sdk-for-cpp in this case). You can use the third_party* folder provided by us (rename whichever you are using between third_party_msvc15win32 and third_party_msvc15win64 to third_party). 
   
-7. Build projects using Qt Creator. The project for the SDK is sdk\sdk.pro. The project for the samples is in samples\samples.pro. Build sdk.pro before samples.pro. Use the following steps to build each project.
+6. Build projects using Qt Creator. The project for the SDK is sdk\sdk.pro. The project for the samples is in samples\samples.pro. Build sdk.pro before samples.pro. Use the following steps to build each project.
   ```
   Select the Desktop Qt5.7.0 MSVC2015 32-bit or 64-bit kit while opening the .pro file.
   Right click the project in the Projects explorer and click Rebuild.
   Run qmake every time you change the .pro file before building (qmake generates the makefiles which nmake builds).
   ```
 
-8. To run sample apps from Qt Creator, add the path to the OpenSSL libs in the Qt environment.
+7. To run sample apps from Qt Creator, add the path to the OpenSSL libs in the Qt environment.
  * Press Ctrl+5
  * Go to PATH in Build Environment
  * Add ..third_party\lib\eay to the PATH environment variable.
