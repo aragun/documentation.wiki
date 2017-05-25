@@ -1,0 +1,7 @@
+``` git
+git checkout master
+git merge --no-ff dev
+git tag -a vX.Y.Z -m "Release message"
+git push origin master
+git push origin vX.Y.Z
+```
