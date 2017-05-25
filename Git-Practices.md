@@ -1,3 +1,4 @@
+### Merging to master
 ``` git
 git checkout master
 git merge --no-ff dev
