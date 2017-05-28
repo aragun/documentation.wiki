@@ -9,3 +9,6 @@ git push origin vX.Y.Z
 
 Create and checkout:
 ``` git checkout -b <branch> ```
+
+Git add current folder:
+``` git add -- <folder> ```
