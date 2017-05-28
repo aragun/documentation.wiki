@@ -6,3 +6,6 @@ git tag -a vX.Y.Z -m "Release message"
 git push origin master
 git push origin vX.Y.Z
 ```
+
+Create and checkout:
+``` git checkout -b <branch> ```
