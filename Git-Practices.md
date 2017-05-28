@@ -12,3 +12,5 @@ Create and checkout:
 
 Git add current folder:
 ``` git add -- <folder> ```
+Push local branch to remote: 
+``` git push -u origin <branch>
