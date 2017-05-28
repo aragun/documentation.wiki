@@ -9,7 +9,12 @@ git push origin vX.Y.Z
 
 Create and checkout:  
 ``` git checkout -b <branch> ```  
-Git add current folder:  
-``` git add -- <folder> ```  
+Git add:  
+``` 
+git add -- folder //adds folder
+git add -A //stages All
+git add . //stages new and modified, without deleted
+git add -u //stages modified and deleted, without new 
+```  
 Push local branch to remote:   
 ``` git push -u origin <branch> ```
