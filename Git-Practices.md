@@ -7,10 +7,9 @@ git push origin master
 git push origin vX.Y.Z
 ```
 
-Create and checkout:
-``` git checkout -b <branch> ```
-
-Git add current folder:
-``` git add -- <folder> ```
-Push local branch to remote: 
+Create and checkout:  
+``` git checkout -b <branch> ```  
+Git add current folder:  
+``` git add -- <folder> ```  
+Push local branch to remote:   
 ``` git push -u origin <branch> ```
