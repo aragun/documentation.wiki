@@ -1,3 +1,8 @@
+### Show diff of staged changes
+``` 
+git diff --staged
+```
+
 ### Merging to master
 ``` git
 git checkout master
