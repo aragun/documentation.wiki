@@ -5,7 +5,8 @@ For detailed guidance of the code samples, see [Linux code examples](https://msd
 ---
 ## Supported targets
 - [Windows](#windows)
-- [Ubuntu 14.04](#ubuntu-1404)
+- [Ubuntu 17.04](#Ubuntu-1704-Zesty-Zapus-or-higher)
+- [Ubuntu Other Releases](#other-ubuntu-releases)
 
 ### Windows
 
