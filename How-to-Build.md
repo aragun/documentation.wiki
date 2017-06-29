@@ -5,7 +5,7 @@ For detailed guidance of the code samples, see [Linux code examples](https://msd
 ---
 ## Supported targets
 - [Windows](#windows)
-- [Ubuntu 17.04](#Ubuntu-1704-Zesty-Zapus-or-higher)
+- [Ubuntu 17.04](#Ubuntu-1704-or-higher)
 - [Ubuntu Other Releases](#other-ubuntu-releases)
 
 ### Windows
@@ -50,7 +50,7 @@ If Qt is unable to find a compiler install Visual C++ 2015 Build Tools  http://l
 
 ### Ubuntu
 
-#### Ubuntu 17.04 (Zesty Zapus) or higher
+#### Ubuntu 17.04 or higher
 
 1. Install dev dependencies:
   ```
