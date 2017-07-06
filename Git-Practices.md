@@ -1,3 +1,9 @@
+### Git Squash
+```
+git rebase -i <parent-of-commit-you-want-to-rebase-from>
+git rebase --continue (if merge conflicts occur)
+```
+
 ### Show diff of staged changes
 ``` 
 git diff --staged
